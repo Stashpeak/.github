@@ -8,9 +8,8 @@
 
 | Repo | Description | Visibility |
 |------|-------------|------------|
-| [app](https://github.com/Stashpeak/app) | Main application — open source | Public |
-| web | Landing page | Private |
-| internal-docs | Internal documentation | Private |
+| [app](https://github.com/Stashpeak/app) | Main application - open source | Public |
+| [docs](https://github.com/Stashpeak/docs) | Documentation repo and docs site | Public |
 
 ---
 
