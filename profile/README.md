@@ -8,7 +8,7 @@
 
 | Repo | Description | Status |
 |------|-------------|--------|
-| app | Main application | 🔒 Coming Soon |
+| [Stashpeak-app](https://github.com/Stashpeak/Stashpeak-app) | Main application | ✅ Public |
 | [SimLauncher](https://github.com/Stashpeak/SimLauncher) | Multi-app launcher for simracing (GPL-3.0) | ✅ Public |
 
 ---
